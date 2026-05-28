@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Sono", sans-serif;
+            margin: 40px 20px;
+        }
+        /* 桌面端：弹性横向布局 */
+        .pricing-container {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .pricing-plan {
+            background-color: #f2f2f2;
+            text-align: center;
+            flex: 1;
+            max-width: 400px;
+            border-radius: 5px;
+            padding: 20px 15px;
+        }
+        .plan-title {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        .plan-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .plan-features {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 28px;
+        }
+        .plan-features li {
+            margin-bottom: 20px;
+        }
+        .plan-button {
+            background-color: coral;
+            color: white;
+            border: none;
+            border-radius: 3px;
+            padding: 6px 12px;
+        }
+        /* 小屏媒体查询：垂直堆叠 */
+        @media (max-width: 1250px) {
+            .pricing-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 1.5rem;
+            }
+            .pricing-plan {
+                width: 90%;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pricing-container">
+        <div class="pricing-plan">
+            <div class="plan-title">Basic</div>
+            <div class="plan-price">$9.99/month</div>
+            <ul class="plan-features">
+                <li>✅ 10GB Storage</li>
+                <li>✅ 1 User</li>
+                <li>❌ Support</li>
+            </ul>
+            <button class="plan-button">Sign Up</button>
+        </div>
+
+        <div class="pricing-plan">
+            <div class="plan-title">Standard</div>
+            <div class="plan-price">$19.99/month</div>
+            <ul class="plan-features">
+                <li>✅ 50GB Storage</li>
+                <li>✅ 5 Users 何俊毅 034 </li>
+                <li>✅ Phone & Email Support</li>
+            </ul>
+            <button class="plan-button">Sign Up</button>
+        </div>
+
+        <div class="pricing-plan">
+            <div class="plan-title">Premium</div>
+            <div class="plan-price">$49.99/month</div>
+            <ul class="plan-features">
+                <li>✅ 100GB Storage</li>
+                <li>✅ 10 Users</li>
+                <li>✅ 24/7 Support</li>
+            </ul>
+            <button class="plan-button">Sign Up</button>
+        </div>
+    </div>
+</body>
+</html>
